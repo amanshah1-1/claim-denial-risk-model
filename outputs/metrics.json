@@ -1,0 +1,29 @@
+{
+  "validation_metrics": {
+    "logreg": {
+      "roc_auc": 0.708047563908435,
+      "pr_auc": 0.4477875792414847,
+      "capture_rate_at_25pct": 0.4854368932038835,
+      "precision_at_25pct": 0.37037037037037035,
+      "n_reviewed_at_25pct": 135,
+      "base_rate": 0.19109461966604824
+    },
+    "xgboost": {
+      "roc_auc": 0.7041952436091565,
+      "pr_auc": 0.4570790137345818,
+      "capture_rate_at_25pct": 0.5436893203883495,
+      "precision_at_25pct": 0.4148148148148148,
+      "n_reviewed_at_25pct": 135,
+      "base_rate": 0.19109461966604824
+    }
+  },
+  "selected_model": "xgboost",
+  "test_metrics": {
+    "roc_auc": 0.6986573576799142,
+    "pr_auc": 0.5174460789285578,
+    "capture_rate_at_25pct": 0.45,
+    "precision_at_25pct": 0.4666666666666667,
+    "n_reviewed_at_25pct": 135,
+    "base_rate": 0.2597402597402597
+  }
+}
